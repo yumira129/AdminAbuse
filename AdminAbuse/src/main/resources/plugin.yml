@@ -1,0 +1,17 @@
+name: AdminAbuse
+version: 1.0.0
+main: ru.adminabuse.AdminAbuse
+api-version: 1.16
+author: David
+description: Ивент АДМИН-АБЬЮЗ - падающие перевёрнутые овцы на спавне.
+
+commands:
+  adminabuse:
+    description: Управление ивентом АДМИН-АБЬЮЗ
+    usage: /adminabuse <start|stop>
+    permission: adminabuse.admin
+
+permissions:
+  adminabuse.admin:
+    description: Запуск и остановка ивента
+    default: op
